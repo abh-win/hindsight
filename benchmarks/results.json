@@ -1,0 +1,22 @@
+{
+  "cpu_threads": 12,
+  "portfolio": {
+    "bars": 1000000,
+    "assets": 50,
+    "hindsight_s": 0.27705889499998193,
+    "numpy_s": 0.3461078190000535,
+    "pandas_s": 1.1761680810000144
+  },
+  "sweep": {
+    "bars": 1000000,
+    "configs": 9703,
+    "hindsight_s": 4.313897248999865,
+    "pandas_per_config_s": 0.04052739999997357,
+    "pandas_extrapolated_s": 393.23736219974353
+  },
+  "backtrader": {
+    "bars": 100000,
+    "backtrader_s": 5.270771411999931,
+    "hindsight_s": 0.0006353569999646425
+  }
+}

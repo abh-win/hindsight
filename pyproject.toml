@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel", "pybind11>=2.13"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hindsight-bt"
+version = "0.1.0"
+description = "Look-ahead-bias fuzzer and a fast C++ backtester for quant and ML research code"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest", "scikit-learn", "pyarrow", "backtrader", "matplotlib", "lightgbm"]
+
+[project.scripts]
+hindsight = "hindsight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

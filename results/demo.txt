@@ -1,0 +1,12 @@
+out-of-sample annualised Sharpe      0 bp cost     0.5 bp cost
+leaky features                          1127.0           417.5
+clean features                           438.0          -185.4
+
+$ hindsight check on leaky_features:
+LOOK-AHEAD DETECTED in 3 output column(s) (>= 19999 future bar(s) used):
+  - ofi_z: row 2026-10-17 19:17:56 changed when future data was removed (8/8 trials, >= 19999 bars ahead)  [np.float64(0.006421187464736693) vs truncation-run value]
+  - imb_sparse: row 2026-10-17 20:13:28 changed when future data was removed (5/8 trials, >= 85 bars ahead)  [np.float64(0.8092777365153659) vs truncation-run value]
+  - smooth_dev: row 2026-10-17 20:03:29 changed when future data was removed (8/8 trials, >= 5 bars ahead)  [np.float64(0.0) vs truncation-run value]
+
+$ hindsight check on clean_features:
+CAUSAL: no look-ahead found in 8 trials
